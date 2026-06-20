@@ -1,0 +1,11 @@
+C:\CURS-000564-master\Examen\Examen\4.Domain\bin\Debug\net10.0\4.Domain.deps.json
+C:\CURS-000564-master\Examen\Examen\4.Domain\bin\Debug\net10.0\4.Domain.dll
+C:\CURS-000564-master\Examen\Examen\4.Domain\bin\Debug\net10.0\4.Domain.pdb
+C:\CURS-000564-master\Examen\Examen\4.Domain\obj\Debug\net10.0\4.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\CURS-000564-master\Examen\Examen\4.Domain\obj\Debug\net10.0\4.Domain.AssemblyInfoInputs.cache
+C:\CURS-000564-master\Examen\Examen\4.Domain\obj\Debug\net10.0\4.Domain.AssemblyInfo.cs
+C:\CURS-000564-master\Examen\Examen\4.Domain\obj\Debug\net10.0\4.Domain.csproj.CoreCompileInputs.cache
+C:\CURS-000564-master\Examen\Examen\4.Domain\obj\Debug\net10.0\4.Domain.dll
+C:\CURS-000564-master\Examen\Examen\4.Domain\obj\Debug\net10.0\refint\4.Domain.dll
+C:\CURS-000564-master\Examen\Examen\4.Domain\obj\Debug\net10.0\4.Domain.pdb
+C:\CURS-000564-master\Examen\Examen\4.Domain\obj\Debug\net10.0\ref\4.Domain.dll

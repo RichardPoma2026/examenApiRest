@@ -1,0 +1,22 @@
+E:\dev\Curso .net 10\examen\Examen\Examen.Domain\bin\Debug\net10.0\Examen.Domain.deps.json
+E:\dev\Curso .net 10\examen\Examen\Examen.Domain\bin\Debug\net10.0\Examen.Domain.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Domain\bin\Debug\net10.0\Examen.Domain.pdb
+E:\dev\Curso .net 10\examen\Examen\Examen.Domain\obj\Debug\net10.0\Examen.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\dev\Curso .net 10\examen\Examen\Examen.Domain\obj\Debug\net10.0\Examen.Domain.AssemblyInfoInputs.cache
+E:\dev\Curso .net 10\examen\Examen\Examen.Domain\obj\Debug\net10.0\Examen.Domain.AssemblyInfo.cs
+E:\dev\Curso .net 10\examen\Examen\Examen.Domain\obj\Debug\net10.0\Examen.Domain.csproj.CoreCompileInputs.cache
+E:\dev\Curso .net 10\examen\Examen\Examen.Domain\obj\Debug\net10.0\Examen.Domain.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Domain\obj\Debug\net10.0\refint\Examen.Domain.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Domain\obj\Debug\net10.0\Examen.Domain.pdb
+E:\dev\Curso .net 10\examen\Examen\Examen.Domain\obj\Debug\net10.0\ref\Examen.Domain.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Domain\bin\Debug\net10.0\Examen.Domain.deps.json
+C:\CURS-000564-master\Examen\Examen\Examen.Domain\bin\Debug\net10.0\Examen.Domain.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Domain\bin\Debug\net10.0\Examen.Domain.pdb
+C:\CURS-000564-master\Examen\Examen\Examen.Domain\obj\Debug\net10.0\Examen.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\CURS-000564-master\Examen\Examen\Examen.Domain\obj\Debug\net10.0\Examen.Domain.AssemblyInfoInputs.cache
+C:\CURS-000564-master\Examen\Examen\Examen.Domain\obj\Debug\net10.0\Examen.Domain.AssemblyInfo.cs
+C:\CURS-000564-master\Examen\Examen\Examen.Domain\obj\Debug\net10.0\Examen.Domain.csproj.CoreCompileInputs.cache
+C:\CURS-000564-master\Examen\Examen\Examen.Domain\obj\Debug\net10.0\Examen.Domain.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Domain\obj\Debug\net10.0\refint\Examen.Domain.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Domain\obj\Debug\net10.0\Examen.Domain.pdb
+C:\CURS-000564-master\Examen\Examen\Examen.Domain\obj\Debug\net10.0\ref\Examen.Domain.dll

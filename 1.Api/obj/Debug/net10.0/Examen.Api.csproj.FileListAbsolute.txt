@@ -1,0 +1,438 @@
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.csproj.AssemblyReference.cache
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\rpswa.dswa.cache.json
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.GeneratedMSBuildEditorConfig.editorconfig
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.AssemblyInfoInputs.cache
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.AssemblyInfo.cs
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.csproj.CoreCompileInputs.cache
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.MvcApplicationPartsAssemblyInfo.cache
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\appsettings.Development.json
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\appsettings.json
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Api.staticwebassets.endpoints.json
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Api.exe
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Api.deps.json
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Api.runtimeconfig.json
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Api.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Api.pdb
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\AutoMapper.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Azure.Core.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Azure.Identity.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\FluentValidation.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Humanizer.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.OpenApi.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Mono.TextTemplating.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Newtonsoft.Json.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Scalar.AspNetCore.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\System.ClientModel.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\System.CodeDom.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\System.Composition.Convention.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\System.Composition.Hosting.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\System.Composition.Runtime.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\System.Composition.TypedParts.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\System.Memory.Data.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Application.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Domain.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Infrastructure.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Application.pdb
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Infrastructure.pdb
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Domain.pdb
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\rjimswa.dswa.cache.json
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\scopedcss\bundle\Examen.Api.styles.css
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\staticwebassets.build.json
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\staticwebassets.build.json.cache
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\staticwebassets.development.json
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\swae.build.ex.cache
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.csproj.Up2Date
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\refint\Examen.Api.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.pdb
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.genruntimeconfig.cache
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\ref\Examen.Api.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ClosedXML.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ClosedXML.Parser.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\DocumentFormat.OpenXml.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\DocumentFormat.OpenXml.Framework.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\ExcelNumberFormat.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\RBush.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\SixLabors.Fonts.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\System.IO.Packaging.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.MvcApplicationPartsAssemblyInfo.cs
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-Black.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-BlackItalic.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-Bold.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-BoldItalic.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-ExtraBold.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-ExtraBoldItalic.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-ExtraLight.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-ExtraLightItalic.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-Italic.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-Light.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-LightItalic.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-Medium.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-MediumItalic.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-Regular.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-SemiBold.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-SemiBoldItalic.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-Thin.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-ThinItalic.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\OFL.txt
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\QuestPDF.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\linux-arm64\native\libQuestPdfSkia.so
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\linux-arm64\native\libqpdf.so
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libqpdf.so
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\linux-x64\native\libQuestPdfSkia.so
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\linux-x64\native\libqpdf.so
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\osx-arm64\native\libqpdf.dylib
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\osx-x64\native\libqpdf.dylib
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x64\native\QuestPdfSkia.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x64\native\libgcc_s_seh-1.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x64\native\libstdc++-6.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x64\native\libwinpthread-1.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x64\native\qpdf.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x64\native\zlib1.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x86\native\QuestPdfSkia.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x86\native\libgcc_s_dw2-1.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x86\native\libstdc++-6.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x86\native\libwinpthread-1.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x86\native\qpdf.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x86\native\zlib1.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Api\bin\Debug\net10.0\RabbitMQ.Client.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\appsettings.Development.json
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\appsettings.json
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Api.staticwebassets.endpoints.json
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-Black.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-BlackItalic.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-Bold.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-BoldItalic.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-ExtraBold.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-ExtraBoldItalic.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-ExtraLight.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-ExtraLightItalic.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-Italic.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-Light.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-LightItalic.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-Medium.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-MediumItalic.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-Regular.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-SemiBold.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-SemiBoldItalic.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-Thin.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\Lato-ThinItalic.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\LatoFont\OFL.txt
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Api.exe
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Api.deps.json
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Api.runtimeconfig.json
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Api.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Api.pdb
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\AutoMapper.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Azure.Core.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Azure.Identity.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ClosedXML.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ClosedXML.Parser.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\DocumentFormat.OpenXml.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\DocumentFormat.OpenXml.Framework.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ExcelNumberFormat.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\FluentValidation.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Humanizer.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\QuestPDF.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\RabbitMQ.Client.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\RBush.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Scalar.AspNetCore.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\SixLabors.Fonts.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\System.ClientModel.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\System.CodeDom.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\System.IO.Packaging.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\System.Memory.Data.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\linux-arm64\native\libQuestPdfSkia.so
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\linux-arm64\native\libqpdf.so
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libqpdf.so
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\linux-x64\native\libQuestPdfSkia.so
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\linux-x64\native\libqpdf.so
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\osx-arm64\native\libqpdf.dylib
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\osx-x64\native\libqpdf.dylib
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x64\native\QuestPdfSkia.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x64\native\libgcc_s_seh-1.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x64\native\libstdc++-6.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x64\native\libwinpthread-1.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x64\native\qpdf.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x64\native\zlib1.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x86\native\QuestPdfSkia.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x86\native\libgcc_s_dw2-1.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x86\native\libstdc++-6.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x86\native\libwinpthread-1.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x86\native\qpdf.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\runtimes\win-x86\native\zlib1.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Application.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Domain.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Infrastructure.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Application.pdb
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Infrastructure.pdb
+C:\CURS-000564-master\Examen\Examen\Examen.Api\bin\Debug\net10.0\Examen.Domain.pdb
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.csproj.AssemblyReference.cache
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.AssemblyInfoInputs.cache
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.AssemblyInfo.cs
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.csproj.CoreCompileInputs.cache
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\scopedcss\bundle\Examen.Api.styles.css
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\staticwebassets.build.json
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\staticwebassets.development.json
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\swae.build.ex.cache
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.csproj.Up2Date
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\refint\Examen.Api.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.pdb
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\Examen.Api.genruntimeconfig.cache
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\ref\Examen.Api.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Api\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

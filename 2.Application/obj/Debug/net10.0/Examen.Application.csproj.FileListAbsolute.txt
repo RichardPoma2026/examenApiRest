@@ -1,0 +1,68 @@
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\Examen.Application.deps.json
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\Examen.Application.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\Examen.Application.pdb
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\Examen.Domain.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\Examen.Domain.pdb
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\obj\Debug\net10.0\Examen.Application.csproj.AssemblyReference.cache
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\obj\Debug\net10.0\Examen.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\obj\Debug\net10.0\Examen.Application.AssemblyInfoInputs.cache
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\obj\Debug\net10.0\Examen.Application.AssemblyInfo.cs
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\obj\Debug\net10.0\Examen.Application.csproj.CoreCompileInputs.cache
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\obj\Debug\net10.0\Examen.A.2E3E2295.Up2Date
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\obj\Debug\net10.0\Examen.Application.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\obj\Debug\net10.0\refint\Examen.Application.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\obj\Debug\net10.0\Examen.Application.pdb
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\obj\Debug\net10.0\ref\Examen.Application.dll
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-Black.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-BlackItalic.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-Bold.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-BoldItalic.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-ExtraBold.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-ExtraBoldItalic.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-ExtraLight.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-ExtraLightItalic.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-Italic.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-Light.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-LightItalic.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-Medium.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-MediumItalic.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-Regular.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-SemiBold.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-SemiBoldItalic.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-Thin.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-ThinItalic.ttf
+E:\dev\Curso .net 10\examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\OFL.txt
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-Black.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-BlackItalic.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-Bold.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-BoldItalic.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-ExtraBold.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-ExtraBoldItalic.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-ExtraLight.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-ExtraLightItalic.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-Italic.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-Light.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-LightItalic.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-Medium.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-MediumItalic.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-Regular.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-SemiBold.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-SemiBoldItalic.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-Thin.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\Lato-ThinItalic.ttf
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\LatoFont\OFL.txt
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\Examen.Application.deps.json
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\Examen.Application.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\Examen.Application.pdb
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\Examen.Domain.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Application\bin\Debug\net10.0\Examen.Domain.pdb
+C:\CURS-000564-master\Examen\Examen\Examen.Application\obj\Debug\net10.0\Examen.Application.csproj.AssemblyReference.cache
+C:\CURS-000564-master\Examen\Examen\Examen.Application\obj\Debug\net10.0\Examen.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\CURS-000564-master\Examen\Examen\Examen.Application\obj\Debug\net10.0\Examen.Application.AssemblyInfoInputs.cache
+C:\CURS-000564-master\Examen\Examen\Examen.Application\obj\Debug\net10.0\Examen.Application.AssemblyInfo.cs
+C:\CURS-000564-master\Examen\Examen\Examen.Application\obj\Debug\net10.0\Examen.Application.csproj.CoreCompileInputs.cache
+C:\CURS-000564-master\Examen\Examen\Examen.Application\obj\Debug\net10.0\Examen.A.2E3E2295.Up2Date
+C:\CURS-000564-master\Examen\Examen\Examen.Application\obj\Debug\net10.0\Examen.Application.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Application\obj\Debug\net10.0\refint\Examen.Application.dll
+C:\CURS-000564-master\Examen\Examen\Examen.Application\obj\Debug\net10.0\Examen.Application.pdb
+C:\CURS-000564-master\Examen\Examen\Examen.Application\obj\Debug\net10.0\ref\Examen.Application.dll
